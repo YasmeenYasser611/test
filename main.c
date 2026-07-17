@@ -1,3 +1,4 @@
 int main(){
-int x
+int x;
+z=x+y;
 }
